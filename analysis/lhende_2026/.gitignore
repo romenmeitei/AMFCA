@@ -1,0 +1,12 @@
+/upload/
+/raw/
+*.tif
+*.npz
+*.svg
+*.png
+*.pdf
+/*/*.csv
+!/reference/*.csv
+!/Verification/scenes.csv
+!/Verification/contributors.csv
+!/Verification/priority_patch_selection.csv
